@@ -6,34 +6,42 @@ Accounts are particularly useful when a business employs multiple staff members 
 
 Account owners can use roles to limit team members’ access to various tasks and/or interfaces of the account (for example, blocking access to specific sites or blocking access to adding features that require payment). See [Managing Your Team](https://support.wix.com/en/article/wix-studio-managing-your-team) and [Wix Enterprise: About Team Management](https://support.wix.com/en/article/wix-enterprise-about-team-management) for more information.
 
-The Account Level APIs include:
+## Account Level APIs
+
+The Account Level APIs fall into the following groups.
+
+### Sites, projects, and teams
+
+Use these Account Level APIs to manage sites and projects, and the people who work on them:
 
 - [Sites](https://dev.wix.com/docs/api-reference/account-level/sites/introduction): Create sites and headless projects, retrieve site details, organize sites into folders, and perform actions such as publishing a site.
-- [Accounts](https://dev.wix.com/docs/api-reference/account-level/accounts/about-accounts): Create Wix accounts that are child accounts of your account. Only companies with a signed contract with Wix can use this API.
-- [Resellers](https://dev.wix.com/docs/api-reference/account-level/resellers/introduction): Offer paid Wix services to your customers as a reseller, and create, retrieve, and cancel the packages of services you sell.
-- [Domains](https://dev.wix.com/docs/api-reference/account-level/domains/introduction): Search for available domains, connect external domains to Wix, assign domains to sites, manage DNS settings, and check whether a domain can be transferred to Wix.
-- [B2B Site Management](https://dev.wix.com/docs/api-reference/account-level/b2b-site-management/introduction): Transfer sites between accounts, so that partners can manage their clients' sites.
-- Enterprise: Work with the sites and content of a Wix Enterprise account:
-  - [Approvals Workflow](https://dev.wix.com/docs/api-reference/account-level/enterprise/approvals-workflow/archive-info-v1/introduction): Keep a record of what a site showed its visitors over time, by capturing its pages when approved changes go live.
-  - [CMS Compliance](https://dev.wix.com/docs/api-reference/account-level/enterprise/cms-compliance): Submit CMS publishing and unpublishing actions for review, and approve or reject them.
-  - [Site Management](https://dev.wix.com/docs/api-reference/account-level/enterprise/site-management/introduction): Take a published site offline, and install your own SSL certificates on a site's domains.
-- [Channels](https://dev.wix.com/docs/api-reference/account-level/channels/introduction): Refer your own users to Wix as a partner integration, known as a Channel, and link their Wix accounts to your Channel account. Your account must be set up by Wix as a Channel organization account.
-- Studio Workspace: Manage your work as an agency or freelancer that creates sites for clients:
-  - [Partner Profiles](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/partner-profile-v1/introduction): Manage a partner's public profile, which showcases their work in places such as the Partner Directory and the Wix Marketplace.
-  - [Content Collector](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/content-collector): Create intake forms that gather project information from a partner's clients.
-  - [Earnings](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/earnings/introduction): Retrieve the revenue share a partner earned and the payouts made to them.
-  - [Certifications](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/certifications/about-the-certifications-apis): Retrieve the Wix Academy certifications that accounts and their users hold.
-  - [Marketplace](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/marketplace/about-the-marketplace-api): Manage a provider's projects with clients in the Wix Marketplace, and pause or resume the leads the provider receives.
-  - [Feedback](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/feedback/introduction): Collect comments that reviewers, such as clients, pin to a site's pages, and manage those comments.
-  - [Partners Program](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/partners-program/introduction): Retrieve a partner's level, points, and achievements in the Wix Partners Program.
-  - [Templates](https://dev.wix.com/docs/api-reference/account-level/studio-workspace/template-v1/introduction): Turn sites into reusable templates, create sites from them, and publish them for other Wix accounts to use.
-- [Taxonomy](https://dev.wix.com/docs/api-reference/account-level/taxonomy): Get recommendations for business terms.
-- Premium: Work with the Premium products an account pays for or can purchase:
-  - [Premium Platform](https://dev.wix.com/docs/api-reference/account-level/premium/premium-platform/core-services/premium-asset-v2/introduction): Retrieve the Premium products an account pays for, such as Premium plans, domains, and Business Email, and their billing details.
-  - [Business Email](https://dev.wix.com/docs/api-reference/account-level/premium/business-email/introduction): Check which Google Workspace products an account can purchase for its domains, such as Business Email, and retrieve details about the Google Workspace on a domain.
+- [Git Codestore](https://dev.wix.com/docs/api-reference/account-level/git-codestore/introduction): Download the code in the Git repository of an app's managed project as a ZIP file, edit it outside Wix, and upload and commit your changes to a branch.
 - [User Management](https://dev.wix.com/docs/api-reference/account-level/user-management/introduction): Invite Wix users to an account as team members or to a site as collaborators, and manage their roles.
+- [Enterprise](https://dev.wix.com/docs/api-reference/account-level/enterprise): Take sites offline, install your own SSL certificates, review CMS changes before they go live, and keep a record of what a site showed its visitors. These APIs are for Wix Enterprise accounts.
+
+### Domains, Premium products, and AI credits
+
+Use these Account Level APIs to work with domains, Premium products, and AI credits:
+
+- [Domains](https://dev.wix.com/docs/api-reference/account-level/domains/introduction): Search for available domains, connect external domains to Wix, assign domains to sites, manage DNS settings, and check whether a domain can be transferred to Wix.
+- [Premium](https://dev.wix.com/docs/api-reference/account-level/premium): Retrieve the Premium products an account pays for, and check which Google Workspace products, such as Business Email, it can purchase for its domains.
 - [AI Credits](https://dev.wix.com/docs/api-reference/account-level/ai-credits/introduction): Retrieve an account's balance of AI credits, which pay for AI-powered features on Wix.
-- [Git Codestore](https://dev.wix.com/docs/api-reference/account-level/git-codestore/introduction): Download and upload the code in the Git repository of an app's managed project as a ZIP file, so you can work on it outside Wix.
+
+### Partners and resellers
+
+Use these Account Level APIs to offer Wix to your customers and manage work you do for clients:
+
+- [Accounts](https://dev.wix.com/docs/api-reference/account-level/accounts/about-accounts): Create Wix accounts that are child accounts of your account. Only companies with a signed contract with Wix can use this API.
+- [Resellers](https://dev.wix.com/docs/api-reference/account-level/resellers/introduction): Offer paid Wix services to your customers as a reseller, and create, retrieve, and cancel the packages of services you sell. Only selected strategic partners can resell Wix services.
+- [Channels](https://dev.wix.com/docs/api-reference/account-level/channels/introduction): Refer your own users to Wix as a partner integration, known as a Channel, and link their Wix accounts to your Channel account. Your account must be set up by Wix as a Channel organization account.
+- [B2B Site Management](https://dev.wix.com/docs/api-reference/account-level/b2b-site-management/introduction): Transfer sites between accounts, so that strategic partners can manage their clients' sites. Only strategic partners can transfer sites.
+- [Studio Workspace](https://dev.wix.com/docs/api-reference/account-level/studio-workspace): Manage your work as an agency or freelancer that creates sites for clients, including your public profile, Marketplace projects, client feedback, and templates, and read your earnings, certifications, and Partners Program standing.
+
+### Business terms
+
+Use this Account Level API to work with business terms:
+
+- [Taxonomy](https://dev.wix.com/docs/api-reference/account-level/taxonomy): Get recommendations for business terms.
 
 ## Intended audience
 Wix’s Account Level APIs are intended to support the following types of customers:
