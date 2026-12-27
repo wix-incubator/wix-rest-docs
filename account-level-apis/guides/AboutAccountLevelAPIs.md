@@ -1,10 +1,47 @@
 # About Account Level APIs
 
-Wix's account level APIs enable developers to access and manage account level functionality, including domains, transferring sites between accounts, and inviting team members.
+Wix's account level APIs enable developers to access and manage account level functionality, including sites, domains, team members, Premium products, and tools for partners, such as reselling Wix services and transferring sites between accounts.
 
 Accounts are particularly useful when a business employs multiple staff members who all should have access to and permissions to manage one or more sites created for the business, and when a design company creates and designs sites for clients. In these cases, creating a team and sharing account access with the relevant users allows them access to account-level (domains, payment and billing info, etc.) and site-level data. This allows the right people to edit the relevant sites and other account assets to get their work done and keep sites and businesses running smoothly.  
 
 Account owners can use roles to limit team members’ access to various tasks and/or interfaces of the account (for example, blocking access to specific sites or blocking access to adding features that require payment). See [Managing Your Team](https://support.wix.com/en/article/wix-studio-managing-your-team) and [Wix Enterprise: About Team Management](https://support.wix.com/en/article/wix-enterprise-about-team-management) for more information.
+
+## Account Level APIs
+
+The Account Level APIs fall into the following groups.
+
+### Sites, projects, and teams
+
+Use these Account Level APIs to manage sites and projects, and the people who work on them:
+
+- [Sites](https://dev.wix.com/docs/api-reference/account-level/sites/introduction): Create sites and headless projects, retrieve site details, organize sites into folders, and perform actions such as publishing a site.
+- [Git Codestore](https://dev.wix.com/docs/api-reference/account-level/git-codestore/introduction): Download the code in the Git repository of an app's managed project as a ZIP file, edit it outside Wix, and upload and commit your changes to a branch.
+- [User Management](https://dev.wix.com/docs/api-reference/account-level/user-management/introduction): Invite Wix users to an account as team members or to a site as collaborators, and manage their roles.
+- [Enterprise](https://dev.wix.com/docs/api-reference/account-level/enterprise): Take sites offline, install your own SSL certificates, review CMS changes before they go live, and keep a record of what a site showed its visitors. These APIs are for Wix Enterprise accounts.
+
+### Domains, Premium products, and AI credits
+
+Use these Account Level APIs to work with domains, Premium products, and AI credits:
+
+- [Domains](https://dev.wix.com/docs/api-reference/account-level/domains/introduction): Search for available domains, connect external domains to Wix, assign domains to sites, manage DNS settings, and check whether a domain can be transferred to Wix.
+- [Premium](https://dev.wix.com/docs/api-reference/account-level/premium): Retrieve the Premium products an account pays for, and check which Google Workspace products, such as Business Email, it can purchase for its domains.
+- [AI Credits](https://dev.wix.com/docs/api-reference/account-level/ai-credits/introduction): Retrieve an account's balance of AI credits, which pay for AI-powered features on Wix.
+
+### Partners and resellers
+
+Use these Account Level APIs to offer Wix to your customers and manage work you do for clients:
+
+- [Accounts](https://dev.wix.com/docs/api-reference/account-level/accounts/about-accounts): Create Wix accounts that are child accounts of your account. Only companies with a signed contract with Wix can use this API.
+- [Resellers](https://dev.wix.com/docs/api-reference/account-level/resellers/introduction): Offer paid Wix services to your customers as a reseller, and create, retrieve, and cancel the packages of services you sell. Only selected strategic partners can resell Wix services.
+- [Channels](https://dev.wix.com/docs/api-reference/account-level/channels/introduction): Refer your own users to Wix as a partner integration, known as a Channel, and link their Wix accounts to your Channel account. Your account must be set up by Wix as a Channel organization account.
+- [B2B Site Management](https://dev.wix.com/docs/api-reference/account-level/b2b-site-management/introduction): Transfer sites between accounts, so that strategic partners can manage their clients' sites. Only strategic partners can transfer sites.
+- [Studio Workspace](https://dev.wix.com/docs/api-reference/account-level/studio-workspace): Manage your work as an agency or freelancer that creates sites for clients, including your public profile, Marketplace projects, client feedback, and templates, and read your earnings, certifications, and Partners Program standing.
+
+### Business terms
+
+Use this Account Level API to work with business terms:
+
+- [Taxonomy](https://dev.wix.com/docs/api-reference/account-level/taxonomy): Get recommendations for business terms.
 
 ## Intended audience
 Wix’s Account Level APIs are intended to support the following types of customers:
@@ -16,11 +53,11 @@ Wix’s Account Level APIs are intended to support the following types of custom
 - **Enterprise Partners**: Large businesses and organizations that need advanced features and support to build and maintain their websites. 
 
 ## Authorization strategies for account level APIs
-The APIs in this category require using the [admin access with API key strategy](https://dev.wix.com/docs/api-reference/articles/authentication/about-identities#api-key-admin).    
+The identities each API in this category supports vary. APIs that support API keys use the [admin access with API key strategy](https://dev.wix.com/docs/api-reference/articles/authentication/about-identities#api-key-admin). Some methods accept an authenticated Wix user instead or as well, some read methods don't require authentication, and the [Git Codestore API](https://dev.wix.com/docs/api-reference/account-level/git-codestore/introduction) doesn't support API keys at all. Check each API's introduction and method descriptions for the identities it supports.    
 
-To learn how to implement this strategy for headless projects and apps, see [Create a Client with an API Key](https://dev.wix.com/docs/api-reference/articles/authentication/api-keys/make-api-calls-with-an-api-key).  
+To learn how to implement the API key strategy for headless projects and apps, see [Create a Client with an API Key](https://dev.wix.com/docs/api-reference/articles/authentication/api-keys/make-api-calls-with-an-api-key).  
 
-To learn how to implement this strategy for channel and enterprise partners , see the ApiKeyStrategy in [About the Wix Client](https://dev.wix.com/docs/sdk/articles/work-with-the-sdk/about-the-wix-client).  
+To learn how to implement the API key strategy for channel and enterprise partners , see the ApiKeyStrategy in [About the Wix Client](https://dev.wix.com/docs/sdk/articles/work-with-the-sdk/about-the-wix-client).  
 
 ### About API keys
 API keys are authentication tools that account owners and co-owners can create, enabling them and any developers they share the key with to make API calls at the account and site levels. 
